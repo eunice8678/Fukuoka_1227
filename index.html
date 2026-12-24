@@ -150,6 +150,13 @@ body.editing .fab{background:var(--green)}
 footer{text-align:center;font-size:14px;color:var(--mute);padding:0 16px 100px}
 @media(max-width:860px){.hero{grid-template-columns:1fr}.dbody{grid-template-columns:1fr}aside{padding-top:0}}
 @media(max-width:600px){.top{border-radius:0 0 50% 50%/0 0 36px 36px;padding-bottom:44px}.dh{grid-template-columns:auto minmax(0,1fr)}.dact{grid-column:1/-1;justify-content:flex-start}.stamp{width:62px;height:62px}.stamp b{font-size:26px}.slot{grid-template-columns:1fr;gap:6px}.tm{font-size:16px}.two{grid-template-columns:1fr}.ar{display:none}.pins{grid-template-columns:1fr}}
+.guide{margin:28px 0}.guide h2{margin:0 0 6px}.guide>p{margin:0 0 14px;font-size:14px}
+.guide details{background:#fff;border:2.5px solid var(--ink);border-radius:18px;padding:12px 16px;margin-bottom:12px;box-shadow:3px 4px 0 var(--ink);color:var(--ink)}
+.guide summary{cursor:pointer;font-weight:900}.guide summary b{background:var(--coral);color:#fff;border-radius:8px;padding:1px 8px;margin-right:8px;font-size:14px}
+.guide ol{list-style:none;counter-reset:s;padding:0;margin:14px 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.guide li{counter-increment:s;border:2px dashed var(--line);border-radius:14px;padding:10px;font-size:15px}
+.guide li::before{content:counter(s);display:block;font-weight:900;color:var(--coral)}
+.guide p{font-size:14px}.guide .btn{display:inline-block;margin:4px 4px 0 0;white-space:normal}
 </style>
 </head>
 <body>
@@ -261,6 +268,20 @@ footer{text-align:center;font-size:14px;color:var(--mute);padding:0 16px 100px}
   <div class="note"><b>年末年始</b><p>熊本城 12/29 休園（已排 12/27）；高千穗划船往年 12/31 休（已排 12/28）；元旦許多店休。插圖為紙雕風示意圖，點「實景照片」可看真實照片，也能在編輯模式上傳自己的照片。</p></div>
   <div class="edhint">編輯模式：點鉛筆修改、垃圾桶刪除、箭頭調整順序，虛線框可以新增一天、時段或景點美食。刪錯了按下方「復原」。要讓所有人看到修改，請先點右上方的同步狀態設定 GitHub 金鑰。</div>
   <div id="days"></div>
+  <section class="guide" aria-label="搭車與領票圖解">
+    <h2>搭車與領票圖解</h2>
+    <p>點開看步驟；官方說明與圖文教學請點下方連結。部落格的票價與乘車處可能是舊資料，以現場公告為準。</p>
+    <details><summary><b>12/27</b>熊本機場 → 櫻町（飯店）</summary><ol><li>🛬 出關到巴士乘車處</li><li>🚏 4 號（特快 3 號）排隊</li><li>💳 感應信用卡：上、下車各刷一次</li><li>📍 櫻町下車，走約 6 分</li></ol><p>1,400 日圓；不收 Suica</p><p><a class="btn" href="https://watabi.org/articles/kumamoto-airport-access-guide" target="_blank" rel="noopener">🔗 熊本機場交通教學</a> </p></details>
+    <details><summary><b>12/30</b>別府地獄巡禮公車</summary><ol><li>🚉 別府站東口</li><li>🚌 26 號到「血の池地獄前」</li><li>♨️ 往鐵輪看海地獄</li><li>🚌 鐵輪搭 5 或 7 號回別府站西口</li></ol><p>班次現場確認</p><p><a class="btn" href="https://www.bring-you.info/zh-tw/beppu" target="_blank" rel="noopener">🔗 別府交通攻略</a> </p></details>
+    <details><summary><b>12/30</b>由布院之森取票（別府站）</summary><ol><li>🏧 剪票口外的指定席售票機或綠色窗口</li><li>💳 插入結帳的本人信用卡</li><li>🔢 預訂編號＋4 位數認證編號</li><li>🎫 拿好車票再進站</li></ol><p>剪票口內的機器大多不能領；14:36 發車</p><p><a class="btn" href="https://www.jrkyushu.co.jp/chinese/train_reservation/receive/" target="_blank" rel="noopener">🔗 JR 九州官方取票說明（中文）</a> <a class="btn" href="https://www.jrkyushu.co.jp/railway/facility/shiteiseki_kenbaiki/use.html" target="_blank" rel="noopener">📷 售票機操作畫面（官方日文）</a> <a class="btn" href="https://nicklee.tw/2609/jr-kyushu-reservation/" target="_blank" rel="noopener">📷 取票步驟中文教學（日文官網訂票版，畫面可能不同）</a> </p></details>
+    <details><summary><b>12/31</b>由布院 → 博多高速巴士</summary><ol><li>📧 先看確認信的取票方式</li><li>🚏 由布院站前巴士中心</li><li>🚌 16:00 ゆふいん号</li><li>📍 18:07 博多巴士總站</li></ol><p>建議提早 15 分鐘到</p><p><a class="btn" href="https://www.highwaybus.com/gp/info/busStopInfoDetail?lineId=482&amp;stationCd=1227" target="_blank" rel="noopener">🔗 上車站地圖</a> <a class="btn" href="https://www.highwaybus.com/gp/info/busStopInfoDetail?lineId=482&amp;stationCd=854" target="_blank" rel="noopener">📷 下車站地圖</a> </p></details>
+    <details><summary><b>1/1</b>博多 → LaLaport</summary><ol><li>🚉 博多站旁的博多巴士總站</li><li>🚏 1 樓 12 號</li><li>🚌 46L，約 20 分</li><li>📍 LaLaport 前下車</li></ol><p>元旦班次看現場公告</p><p><a class="btn" href="https://www.trvlogue.com/zh-Hant/fukuoka-lalaport-hakata-bus-guide" target="_blank" rel="noopener">🔗 LaLaport 公車教學</a> </p></details>
+    <details><summary><b>1/2</b>博多 → 門司港</summary><ol><li>🚉 博多站</li><li>🚄 到小倉（新幹線或 JR 快速）</li><li>🚃 轉 JR 往門司港</li><li>📍「門司港」站下（不是門司站）</li></ol><p>到下關再搭關門連絡船</p><p><a class="btn" href="https://todolist-japan.com/zh/fukuoka-to-mojiko/" target="_blank" rel="noopener">🔗 博多到門司港教學</a> </p></details>
+    <details><summary><b>1/3</b>天神 → 柳川 30 分遊船</summary><ol><li>🚉 西鐵福岡（天神）站</li><li>🚃 特急到西鐵柳川，約 50 分</li><li>🚕 計程車或公車到城隅町 18</li><li>🛶 丸榮觀光，坐回原處</li></ol><p>先確認 1/3 有開船</p><p><a class="btn" href="https://www.bring-you.info/?p=349175" target="_blank" rel="noopener">🔗 柳川一日遊教學</a> <a class="btn" href="https://www.jalan.net/kankou/spt_guide000000228520/activity/l000062003/" target="_blank" rel="noopener">📷 30 分遊船預約</a> </p></details>
+    <details><summary><b>1/3</b>麵包超人博物館</summary><ol><li>🚇 地鐵「中洲川端」站</li><li>🚪 川端口，往 6 號出口方向</li><li>🛗 Riverain Mall 電梯到 5 樓</li></ol><p>16:00 前入館</p><p><a class="btn" href="https://www.i-fukuoka.jp/area/anpanman-museum/" target="_blank" rel="noopener">🔗 館方資訊與交通</a> </p></details>
+    <details><summary><b>1/4</b>博多 → 太宰府 → 藥院</summary><ol><li>🚏 博多巴士總站 1 樓 11 號</li><li>🚌「旅人」約 40–50 分</li><li>⛩️ 參拜完到西鐵太宰府站</li><li>🚃 二日市轉車到藥院</li></ol><p>11 號月台也有往機場的車，看清楚排隊線</p><p><a class="btn" href="https://blog.jesselin.com/archives/37116/bodo-station-wagon-roundtrip-bus-to-fukuoka-airport-international-airport/" target="_blank" rel="noopener">🔗 旅人號搭乘教學</a> <a class="btn" href="https://nicklee.tw/1275/dazaifu-access/" target="_blank" rel="noopener">📷 太宰府交通比較</a> </p></details>
+    <details><summary><b>1/4</b>博多 → 機場國際線</summary><ol><li>🚇 地鐵博多 → 福岡空港（2 站）</li><li>🪜 B1 出剪票口，跟「國際線連絡巴士」指標</li><li>🚌 1 樓國內線航廈外搭免費接駁車</li><li>✈️ 約 10 分到國際線</li></ol><p>地鐵約 260 日圓</p><p><a class="btn" href="https://nicklee.tw/1276/hakata-to-fukuoka-airport/" target="_blank" rel="noopener">🔗 博多到機場圖文教學</a> </p></details>
+  </section>
   <section class="ckwrap" aria-label="行前準備清單">
     <div class="ckh"><h2>行前預約與準備</h2><div class="prog"><i><b id="pbar"></b></i><span id="ptx"></span></div></div>
     <ul class="ck" id="ck"></ul>
